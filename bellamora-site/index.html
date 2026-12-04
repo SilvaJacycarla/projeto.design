@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bellamora | Bolos feitos com carinho</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Bellamora</a>
+      <nav aria-label="Navegação principal">
+        <a class="active" href="index.html">Início</a>
+        <a href="bolos.html">Nossos bolos</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Bolos feitos com carinho</p>
+        <h1>Um doce momento<br>começa aqui.</h1>
+        <p>Bolos artesanais em sabores especiais para compartilhar com quem você gosta.</p>
+        <a class="button" href="bolos.html">Ver nossos bolos</a>
+      </div>
+      <img class="hero-photo" src="images/morango.jpg" alt="Bolo de morango decorado com frutas frescas">
+    </section>
+
+    <section class="container section" id="sobre">
+      <h2>Bem-vinda à Bellamora</h2>
+      <p class="section-intro">Uma confeitaria dedicada a uma só coisa: deixar seu paladar mais feliz e seu dia mais especial.</p>
+    </section>
+
+    <section class="section pink-section">
+      <div class="container">
+        <div class="section-title-row">
+          <h2>Favoritos da casa</h2>
+          <a class="text-link" href="bolos.html">Ver todos</a>
+        </div>
+        <div class="product-grid" id="bolos-destaque">
+          <!-- Estes cards poderão ser gerados pelo JavaScript. -->
+          <article class="product-card" data-produto-id="1">
+            <a href="detalhes.html?id=1"><img src="images/morango.jpg" alt="Bolo de morango"></a>
+            <div class="product-info"><h3>Bolo de Morango</h3><p>Creme suave e morangos frescos.</p><div class="product-bottom"><strong>R$ 89,90</strong><a href="detalhes.html?id=1">Detalhes</a></div></div>
+          </article>
+          <article class="product-card" data-produto-id="2">
+            <a href="detalhes.html?id=2"><img src="images/chocolate.jpg" alt="Fatia de bolo de chocolate"></a>
+            <div class="product-info"><h3>Bolo de Chocolate</h3><p>Chocolate com cobertura cremosa.</p><div class="product-bottom"><strong>R$ 79,90</strong><a href="detalhes.html?id=2">Detalhes</a></div></div>
+          </article>
+          <article class="product-card" data-produto-id="3">
+            <a href="detalhes.html?id=3"><img src="images/limao.jpg" alt="Bolo de limão"></a>
+            <div class="product-info"><h3>Bolo de Limão</h3><p>Massa leve com um toque cítrico.</p><div class="product-bottom"><strong>R$ 74,90</strong><a href="detalhes.html?id=3">Detalhes</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><strong>Bellamora</strong><span>Bolos feitos com carinho</span></div></footer>
+</body>
+</html>

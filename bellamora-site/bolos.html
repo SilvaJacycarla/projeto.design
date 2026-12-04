@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossos bolos | Bellamora</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Bellamora</a>
+      <nav aria-label="Navegação principal"><a href="index.html">Início</a><a class="active" href="bolos.html">Nossos bolos</a><a href="index.html#sobre">Sobre</a></nav>
+    </div>
+  </header>
+
+  <main class="container catalog-main">
+    <section class="page-heading"><p class="eyebrow">Feitos para adoçar seu dia</p><h1>Nossos bolos</h1><p>Escolha seu sabor favorito.</p></section>
+
+    <form class="search-bar" id="form-busca" role="search">
+      <label class="sr-only" for="busca-bolo">Buscar bolo pelo sabor</label>
+      <input id="busca-bolo" name="busca" type="search" placeholder="Buscar um sabor...">
+      <button class="button" type="submit">Buscar</button>
+    </form>
+    <p class="category-note">Categoria: <strong>Bolos</strong></p>
+
+    <section class="product-grid catalog-grid" id="lista-bolos"></section>
+    
+    <p class="empty-state" id="mensagem-vazia" hidden>Nenhum bolo encontrado. Tente outro sabor.</p>
+  </main>
+
+  <footer class="site-footer"><div class="container"><strong>Bellamora</strong><span>Bolos feitos com carinho</span></div></footer>
+</body>
+</html>

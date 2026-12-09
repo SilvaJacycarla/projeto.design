@@ -9,31 +9,41 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav"><a class="brand" href="index.html">Bellamora</a><nav aria-label="Navegação principal"><a href="index.html">Início</a><a class="active" href="bolos.html">Nossos bolos</a><a href="index.html#sobre">Sobre</a></nav></div>
+    <div class="container nav">
+      <a class="brand" href="index.html">Bellamora</a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a class="active" href="bolos.html">Nossos bolos</a>
+        <a href="index.html#sobre">Sobre</a>
+      </nav>
+    </div>
   </header>
 
   <main class="container detail-main">
     <a class="back-link" href="bolos.html">← Voltar para os bolos</a>
-    <section class="detail-layout" id="detalhe-produto" data-produto-id="1">
-      <img class="detail-photo" id="produto-imagem" src="images/morango.jpg" alt="Bolo de morango decorado com frutas">
+    <section class="detail-layout" id="detalhe-produto">
+      <img class="detail-photo" id="produto-imagem" src="images/morango.jpg" alt="Bolo de Morango">
       <div class="detail-info">
         <p class="eyebrow">Feito com carinho</p>
         <h1 id="produto-nome">Bolo de Morango</h1>
+        <p id="produto-descricao">Creme suave e morangos frescos.</p>
         <p class="detail-price" id="produto-preco">R$ 89,90</p>
-        <p id="produto-descricao">Massa fofinha, creme suave e morangos frescos. Um bolo delicado para deixar qualquer momento mais especial.</p>
         <ul class="product-specs">
-          <li><strong>Tamanho:</strong> <span id="produto-tamanho">Aproximadamente 1,5 kg</span></li>
-          <li><strong>Rendimento:</strong> <span id="produto-porcoes">10 a 12 fatias</span></li>
-          <li><strong>Conservação:</strong> <span id="produto-conservacao">Manter refrigerado</span></li>
+          <li><strong>Feito:</strong> artesanalmente</li>
+          <li><strong>Porções:</strong> ideal para compartilhar</li>
         </ul>
-        <label class="quantity-label" for="quantidade">Quantidade</label>
-        <input id="quantidade" name="quantidade" type="number" min="1" value="1">
-        <button class="button add-button" id="adicionar-carrinho" type="button" data-produto-id="1">Adicionar ao carrinho</button>
-        <p id="mensagem-carrinho" aria-live="polite"></p>
+        <label class="quantity-label" for="quantidade">Quantidade:</label>
+        <input id="quantidade" type="number" min="1" value="1">
+        <button class="button add-button" id="adicionar-carrinho" type="button">Adicionar ao carrinho</button>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container"><strong>Bellamora</strong><span>Bolos feitos com carinho</span></div></footer>
+  <footer class="site-footer">
+    <div class="container">
+      <strong>Bellamora</strong>
+      <span>Bolos feitos com carinho</span>
+    </div>
+  </footer>
 </body>
 </html>
